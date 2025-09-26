@@ -1,0 +1,135 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+.div{
+    width: 100%;
+    padding: 30px 10%;
+}
+ul{
+    display: flex;
+}
+li{
+    list-style: none;
+    margin: 0px 20px;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+.signup button{
+    border: none;
+    border-radius: 7px;
+    background-color: orange;
+    padding: 10px 20px;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.info{
+    width: 500px;
+}
+.info h2{
+    font-size: 50px;
+}
+.info p{
+    margin: 30px 0px;
+    line-height: 30px;
+}
+.img img{
+    width: 100%;
+}
+.bcards{
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+}
+.bcard{
+    width: 300px;
+    margin: 30px;
+    padding: 10px;
+    background-color: #F0F0F0;
+    border: none;
+    border-radius: 7px;
+}
+.bcard img{
+    width: 100%;
+}
+.infobc i{
+    display: inline;
+    color: #42A7C3;
+}
+h6{
+    display: inline-block;
+    font-size: 12px;
+    margin-left: 10px;
+}
+.blue{
+    color: #42A7C3;
+}
+.infobc h4{
+    margin: 20px 0px 10px 0px;
+}
+.infobc h5{
+    margin: 10px 0px 20px 0px;
+}
+.head2{
+    display: flex;
+    justify-content: space-between;
+}
+.info12{
+    margin-top: 30px;
+    width: 700px;
+}
+.info1234{
+    margin-bottom: 30px;
+}
+.info1234 h2{
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+.info1234 p {
+    font-size: 20px;
+}
+.blcard{
+    display: flex;
+    align-items: center;  
+    margin-bottom: 30px;  
+    padding: 20px;
+    border-radius: 8px;
+    transition: 0.1s;
+}
+.blcard:hover{
+    box-shadow: 0px 16px 24px 0px rgba(96, 97, 112, 12);
+    background-color: #FFFFFF;
+
+}
+.blcard h3{
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+.blcard p{
+    font-size: 20px;
+}
+.info12 a{
+    font-size: 20px;
+    font-weight: 700;
+}
+.head3{
+    text-align: center;
+}
+.head3>.img231>img{
+    width: 100%;
+}
+.head4>.img2131>img{
+    width: 100%;
+}
